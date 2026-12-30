@@ -1,0 +1,2 @@
+selected_model,train_end,validation_end,test_end,MAE_kWh,RMSE_kWh,MAPE_pct
+tuned_regressors,2025-09-01,2025-10-31,2025-12-30,17.601748075049542,21.726071568165942,2.7277392388821027
